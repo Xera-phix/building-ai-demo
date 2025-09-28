@@ -17,27 +17,4 @@ a minimal web app for detecting objects in building images using computer vision
 • **ai/ml**: tensorflow.js, coco-ssd model
 • **deployment**: github, vercel-ready
 
-## future plans
-
-• implement yolo + ocr in backend for production
-• add more building-specific object detection
-• integrate with energy audit workflows
-• whatever the team prefers :)
-
-## quick start
-
-```bash
-cd web
-npm install
-npm run dev
-```
-
-open http://localhost:3000
-
-## demo
-
-perfect for showcasing computer vision skills in interviews. detects common objects like toilets, chairs, tvs, etc. with real technical data.
-
----
-
-*built as an mvp to demonstrate ai/ml capabilities for energy auditing applications*
+*built as an mvp to demonstrate cv model capabilities for utmist application*
