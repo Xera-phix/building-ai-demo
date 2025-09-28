@@ -1,0 +1,1 @@
+# Energy Fixture Detector
